@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+/* Previous mock dashboard replaced by the connected TaskFlow application.
 import { BrowserRouter, NavLink, Route, Routes, useLocation, useNavigate } from "react-router-dom";
 import {
   Activity, ArrowDown, ArrowDownRight, ArrowRight, ArrowUp, ArrowUpRight, Bell,
@@ -211,3 +211,6 @@ function TaskFlowApp() {
 export default function TaskFlow() {
   return <BrowserRouter><TaskFlowApp /></BrowserRouter>;
 }
+*/
+
+export { default } from "./ConnectedTaskFlow.jsx";

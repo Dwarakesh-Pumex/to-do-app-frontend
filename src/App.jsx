@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+/* Legacy Todo UI replaced by the authenticated TaskFlow application.
 
 async function api(path = "", options = {}) {
   const res = await fetch("/api/todos" + path, {
@@ -109,3 +109,6 @@ export default function App() {
     </div>
   );
 }
+*/
+
+export { default } from "./ConnectedTaskFlow.jsx";
